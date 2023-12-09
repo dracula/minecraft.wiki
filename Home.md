@@ -51,7 +51,7 @@ Once you've got Inkscape installed, open a terminal in your packdir and run one 
 **Bash (linux):**
 
     shopt -s globstar
-    **/*.svg -d 96 --export-type=png; done
+    **/*.svg -d 96 --export-type=png
 
 **PowerShell (windows):**
 
@@ -69,5 +69,5 @@ DPI Range:
 7. 168
 8. 192
 
-### Setup complete!
+## Setup complete!
 If you've followed the steps without issue up until now, then congrats, you're good to go! Check out the different wiki pages to see other tutorials and style guidelines (wip). Also, you can always re-run the commands from the previous step to regenerate images within the packdir as you work. They're location-independent, so you can entirely ignore Inkscape's (or any other editor's) export gui if you wanted to. Have fun!
